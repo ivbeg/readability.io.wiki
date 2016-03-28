@@ -109,6 +109,6 @@ API доступно по ссылке и http://api.plainrussian.ru/api/1.0/ru/
 Если передать параметр debug=1, то также вернется значение текста которое было передано. 
 
 Вот несколько примеров текстов на которых шло обучение.
-- Бианки "Лесной дом", 1-й класс - http://api.plainrussian.ru/api/1.0/ru/measure/?url=http://readability.io/textsbygrade/1/bianki_lesdom.txt
-- Астафьев "Солдат", 9-й класс - http://api.plainrussian.ru/api/1.0/ru/measure/?url=http://readability.io/textsbygrade/9/astafiev_soldier.txt
+- Бианки "Лесной дом", 1-й класс - http://api.plainrussian.ru/api/1.0/ru/measure/?url=http://plainrussian.ru/textsbygrade/1/bianki_lesdom.txt
+- Астафьев "Солдат", 9-й класс - http://api.plainrussian.ru/api/1.0/ru/measure/?url=http://plainrussian.ru/textsbygrade/9/astafiev_soldier.txt
 и так много документов.
