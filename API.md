@@ -22,17 +22,17 @@
 
 # Как работает API
 
-API доступно по ссылке и http://api.readability.io/api/1.0/ru/measure/
+API доступно по ссылке и http://api.plainrussian.ru/api/1.0/ru/measure/
 и для его работы ему необходимо передать параметр url (для ссылки) или text (как текст).
 
 Параметр url передается при обращении через GET запрос, пример такого обращения выглядит вот так: 
-- http://api.readability.io/api/1.0/ru/measure/?url=http://minsvyaz.ru/ru/news/index.php?id_4=44264
+- http://api.plainrussian.ru/api/1.0/ru/measure/?url=http://minsvyaz.ru/ru/news/index.php?id_4=44264
 
 вот с примером простого текста:
-- http://api.readability.io/api/1.0/ru/measure/?url=http://www.anekdot.ru/id/674877/
+- http://api.plainrussian.ru/api/1.0/ru/measure/?url=http://www.anekdot.ru/id/674877/
 
 или вот:
-- http://api.readability.io/api/1.0/ru/measure/?url=http://www.gosuslugi.ru/pgu/cms/content/isr/view/00000000000/290/309&debug=1
+- http://api.plainrussian.ru/api/1.0/ru/measure/?url=http://www.gosuslugi.ru/pgu/cms/content/isr/view/00000000000/290/309&debug=1
 
 Результат выглядит вот так:
 
@@ -109,6 +109,6 @@ API доступно по ссылке и http://api.readability.io/api/1.0/ru/m
 Если передать параметр debug=1, то также вернется значение текста которое было передано. 
 
 Вот несколько примеров текстов на которых шло обучение.
-- Бианки "Лесной дом", 1-й класс - http://api.readability.io/api/1.0/ru/measure/?url=http://readability.io/textsbygrade/1/bianki_lesdom.txt
-- Астафьев "Солдат", 9-й класс - http://api.readability.io/api/1.0/ru/measure/?url=http://readability.io/textsbygrade/9/astafiev_soldier.txt
+- Бианки "Лесной дом", 1-й класс - http://api.plainrussian.ru/api/1.0/ru/measure/?url=http://readability.io/textsbygrade/1/bianki_lesdom.txt
+- Астафьев "Солдат", 9-й класс - http://api.plainrussian.ru/api/1.0/ru/measure/?url=http://readability.io/textsbygrade/9/astafiev_soldier.txt
 и так много документов.
