@@ -1,1 +1,1 @@
-https://github.com/ivbeg/readability.io.wiki.git
+https://github.com/infoculture/plainrussian
